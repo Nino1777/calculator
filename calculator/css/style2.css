@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+.bg {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E6E6E6;
+}
+.box {
+    width: 30%;
+}
+.head {
+    width: 100%;
+    display: flex;
+    color: #36362C;
+    align-items: center;
+    justify-content: space-between;
+    h3 {
+        font-size: 33px;
+    }
+    h6 {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+}
+.b1 {
+    width: 75px;
+    height: 26px;
+    display: flex;
+    padding: 5px;
+    margin: 7px 0px;
+    align-items: center;
+    border-radius: 35px;
+    justify-content: center;
+    background-color: #D2CDCD;
+}
+.b2 {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #C85402;
+}
+.b2:hover {
+    transition: 0.3s;
+    background-color: #F96B5B;
+    cursor: url('../images/Pointer\ Copy\ 11.png'), auto;
+}
+.theme {
+    gap: 40px;
+    display: flex;
+    align-items: center;
+}
+.button span {
+    font-weight: bold;
+    a {
+        color: #36362C;
+        text-decoration: none;
+    }
+}
+.button span a:hover {
+    color: red;
+}
+.button span:first-child{
+    margin: 0px 0px 0px 7px;
+}
+.button span:nth-child(2){
+    margin: 0px 12px;
+}
+.window {
+    width: 100%;
+    display: flex;
+    padding: 40px;
+    height: 128px;
+    margin: 20px 0px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: #EEEEEE;
+    h1 {
+        color: #36362C;
+        font-size: 50px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+.keyboard {
+    gap: 20px;
+    width: 100%;
+    display: flex;
+    padding: 50px;
+    flex-wrap: wrap;
+    border-radius: 15px;
+    justify-content: space-between;
+    background-color: #D2CDCD;
+}
+.n {
+    width: 101px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    justify-content: center;
+    background-color: #EAE3DC;
+    color: #434A59;
+    font-weight: bold;
+    font-size: 40px;
+    box-shadow: 1px 5px 0px -1px rgba(179,164,151,1);
+    -webkit-box-shadow: 1px 5px 0px -1px rgba(179,164,151,1);
+    -moz-box-shadow: 1px 5px 0px -1px rgba(179,164,151,1);
+}
+.n:hover {
+    transition: 0.3s;
+    cursor: url('../images/Pointer\ Copy\ 11.png'), auto;
+}
+.reset {
+    width: 47%;
+    color: white;
+    font-size: 25px;
+    background-color: #378187;
+    box-shadow: 1px 5px 0px -1px rgba(65,78,115,1);
+    -webkit-box-shadow: 1px 5px 0px -1px rgba(65,78,115,1);
+    -moz-box-shadow: 1px 5px 0px -1px rgba(65,78,115,1);
+}
+.reset:hover {
+    background-color: #62B5BC;
+}
+.eql {
+    width: 47%;
+    color: white;
+    background-color: #C85402;
+    box-shadow: 1px 5px 0px -1px rgba(147,38,26,1);
+    -webkit-box-shadow: 1px 5px 0px -1px rgba(147,38,26,1);
+    -moz-box-shadow: 1px 5px 0px -1px rgba(147,38,26,1);
+}
+.eql:hover {
+    background-color: #FF8A38;
+}
+.del {
+    color: white;
+    font-size: 25px;
+    background-color: #378187;
+    box-shadow: 1px 5px 0px -1px rgba(65,78,115,1);
+    -webkit-box-shadow: 1px 5px 0px -1px rgba(65,78,115,1);
+    -moz-box-shadow: 1px 5px 0px -1px rgba(65,78,115,1);
+}
+.del:hover {
+    background-color: #62B5BC;
+}
+
+
+
+
+
+
+@media only screen and (max-width: 400px) {
+    .bg {
+        height: 100vh;
+    }
+    .box {
+        width: 95%;
+    }
+    .keyboard {
+        gap: 20px;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+    }
+   .n {
+        width: 70px;
+        height: 70px;
+        border-radius: 8px;
+   }
+   .reset {
+        width: 47%;
+   }
+   .eql {
+        width: 47%;
+   }
+}
